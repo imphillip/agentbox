@@ -1,6 +1,12 @@
 # 2026 Agent Market Review: Working Research Log
 
-> **Working research note v0.1 (November 9, 2026).** An initial evidence file for a year-end review. The year is still in progress. Sources were checked on November 9; product access, prices, and policies may change before the final article.
+> **Working research note v0.2 (updated December 6, 2026; first published November 9).** An evidence file for a year-end review. The initial six-product records below retain their November 9 review date. The December architecture supplement has its own source checks; this revision is not a full refresh of product access, prices or policies.
+
+## December addition: delivery architecture
+
+The new [delivery architecture timeline](./agent-delivery-architecture-timeline.md) incorporates a Muse-assisted memo supplied for this research. It extends coverage to Manus, Claude Cowork, ChatGPT Work and Microsoft Copilot Cowork, including 2025 background and dated 2026 changes. Public official sources checked on December 6 support cloud coordination with separately authorized local execution as an important comparison axis.
+
+The supplement also qualifies two claims in the contributed memo: current Work supports cloud coordination with local resources, and Manus 2.0 describes dedicated project environments, local computer use and the separate Cue personal-agent app. Pending dates and Muse product-internal capability details remain identified as unverified. This is a focused addition, not a claim that every initial record below has been rechecked.
 
 The starting observation is that OpenClaw made a persistent personal agent tangible early in 2026. By autumn, Anthropic, OpenAI, Google, and Meta were presenting their own answers, alongside products such as Instinct. An assistant that stays around, has somewhere to work, and contacts its owner when necessary is becoming a recurring product proposition.
 
@@ -99,6 +105,7 @@ A checklist of features would miss much of the change. The comparison needs to f
 | Continuity | What survives a closed app, device shutdown, restart, expired login, and model or runtime replacement? |
 | Initiative and attention | Does it act only on request, on a schedule, on an event, or by deciding to follow up? How many interruptions are useful? |
 | Computer and applications | Whose machine is used? Which desktop, browser, mobile, and API workflows work? Can a person take over? |
+| Coordination and device access | Can cloud work continue independently of a connected device? What happens to local steps when that device disconnects or access is revoked? |
 | Authority and identity | Which accounts represent the agent? Who grants permission, enforces it, records an action, and revokes access? |
 | Memory and exit | Can users inspect, correct, export, or move accumulated context, files, tasks, and permissions? |
 | Completed work and cost | Record outcome quality, elapsed time, model and environment charges, retries, and human review or recovery time. |
@@ -143,6 +150,7 @@ All sources below were checked on **November 9, 2026**. Dates identify publicati
 
 ## Revision log
 
+- **December 6, 2026 — v0.2:** Added the separately sourced delivery architecture supplement, broader product references, qualifications to the supplied memo, and a cloud/local disconnection test dimension. Kept the initial product records' November review context explicit.
 - **November 9, 2026 — v0.1:** Established the six-product source collection, separated announcement and rollout milestones, recorded Spark's confirmed rename with an unresolved date, and defined evidence needed for the year-end review.
 
 [oc-home]: https://openclaw.ai/

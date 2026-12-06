@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Added a sourced agent delivery architecture timeline, incorporating a Muse-assisted memo with explicit qualifications and linking it into the year-end market research log.
 - Started a dated research log for the 2026 agent market review, with six product records, official sources, rollout and naming changes, and an evidence collection backlog.
 - Added a follow-up essay comparing five business models for agent computing environments, including NetworkFlows as a colocation example.
 - Added an essay on persistent computers for agents, existing desktop software, human handoffs, and continuity across sessions and runtimes.

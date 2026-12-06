@@ -103,6 +103,10 @@ export default defineConfig({
           items: [
             { text: 'Overview', link: '/research/' },
             {
+              text: 'Agent Delivery Architecture',
+              link: '/research/agent-delivery-architecture-timeline',
+            },
+            {
               text: '2026 Agent Market Review: Working Research Log',
               link: '/research/2026-agent-market-review-research-log',
             },
